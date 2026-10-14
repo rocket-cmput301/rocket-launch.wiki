@@ -20,3 +20,31 @@ TODO
 - Assign tasks (CRC card creation, Wiki setup, UI/storyboarding)
 - Follow up on sample org structure with Jordan
 
+
+***
+
+October 13, 2026
+
+Title: Project Meeting #1
+
+Attendance
+Abdou
+Nick
+Lem
+Joaquin
+Ebube
+
+Discussion Summary
+The goal is to complete Project Part 2 before next week and have content available for feedback.
+
+Delegating tasks:
+- UI Mockups: Daniel, Lem, Abdou
+- CRC: Joaquin
+- Product Backlog: Nick
+- Wiki: Ebube (work with CRC and Product)
+
+Next Steps
+- Complete Project Part 2 for Jordan's review
+- Evaluate project foundation for next parts of the project
+
+
