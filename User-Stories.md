@@ -2,11 +2,6 @@
 
 User stories developed from the project description provided by the course instructors, organized by actors: Entrant, Campsite Owner, and Administrator
 
-| User Story ID | Description |
-| ----------- | ----------- |
-| ID | Desc |
-| ID | Desc |
-
 ## Entrant
 
 | User Story ID | Description |
