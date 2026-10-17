@@ -18,7 +18,7 @@ Team Rocket is a group designing a campsite reservation system application. This
 ### Project Part 2
 * [Product Backlog](url)
 * [CRC Cards](url)
-* 
+* [UI Mockups & Storyboard](url)
 
 ### Project Part 3
 
