@@ -4,12 +4,7 @@ Add CRC cards for each class.
 - Class names marked with asterisk (*) are proposed classes that may be refactored as the group wants / should expect to be updated very frequently during development
 - Responsibilities marked with a (+) at the beginning are related to the WOW Factors that haven't been confirmed yet
 
-
----
-# Card Template
-based on the CRC Cards in the Google Chat
-
-## Class Category
+## Category Template
 #### Class Name
 | Responsibilities | Collaborators |
 |---|---|
