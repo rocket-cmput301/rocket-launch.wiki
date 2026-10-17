@@ -17,6 +17,10 @@ Below are user stories developed from the project description, organized by acto
 | ID | Desc |
 | ID | Desc |
 | ID | Desc |
+| ID | Desc |
+| ID | Desc |
+| ID | Desc |
+| ID | Desc |
 
 ## Campsite Owner
 
