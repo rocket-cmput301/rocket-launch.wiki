@@ -21,8 +21,8 @@ Team Rocket is a group designing a campsite reservation system application. This
 * [[User Interface Mockups]]
 
 ### Project Part 3
+* [Sprint Planning & Review](https://github.com/rocket-cmput301/rocket-launch/wiki/Sprint-Planning-&-Review#project-part-3-sprints)
 
 ### Project Part 4
-
-<Enter Here>
+* [Sprint Planning & Review](https://github.com/rocket-cmput301/rocket-launch/wiki/Sprint-Planning-&-Review#project-part-4-sprints)
 
