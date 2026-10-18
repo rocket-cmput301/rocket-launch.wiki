@@ -5,8 +5,8 @@
 Attendance
 - [X] Abdou
 - [X] Ebube
-- [] Joaquin
-- [] Lem
+- [ ] Joaquin
+- [ ] Lem
 - [X] Nick
 - [X] Daniel
 
@@ -32,7 +32,7 @@ Attendance
 - [X] Joaquin
 - [X] Lem
 - [X] Nick
-- [] Daniel
+- [ ] Daniel
 
 Discussion Summary
 : The goal is to complete Project Part 2 before next week and have content available for feedback.
