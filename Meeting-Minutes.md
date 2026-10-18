@@ -1,17 +1,17 @@
-October 06, 2026
+# October 06, 2026
 
-Title: Inital Project Meeting
+**Title**: Inital Project Meeting
 
 Attendance
-Abdou
-Daniel
-Nick
-Ebube
+- [X] Abdou
+- [X] Ebube
+- [] Joaquin
+- [] Lem
+- [X] Nick
+- [X] Daniel
 
 Discussion Summary
-Met with mentor Jordan to gauge current status. Complete items in TODO
-
-
+: Met with mentor Jordan to gauge current status. Complete items in TODO
 
 TODO
 - Set up project boards for user stories and sprint planning
@@ -20,22 +20,22 @@ TODO
 - Assign tasks (CRC card creation, Wiki setup, UI/storyboarding)
 - Follow up on sample org structure with Jordan
 
-
 ***
 
-October 13, 2026
+# October 13, 2026
 
-Title: Project Meeting #1
+**Title**: Project Meeting #1
 
 Attendance
-Abdou
-Nick
-Lem
-Joaquin
-Ebube
+- [X] Abdou
+- [X] Ebube
+- [X] Joaquin
+- [X] Lem
+- [X] Nick
+- [] Daniel
 
 Discussion Summary
-The goal is to complete Project Part 2 before next week and have content available for feedback.
+: The goal is to complete Project Part 2 before next week and have content available for feedback.
 
 Delegating tasks:
 - UI Mockups: Daniel, Lem, Abdou
@@ -45,6 +45,6 @@ Delegating tasks:
 
 Next Steps
 - Complete Project Part 2 for Jordan's review
-- Evaluate project foundation for next parts of the project
+- Evaluate the project foundation for the next parts of the project
 
 
