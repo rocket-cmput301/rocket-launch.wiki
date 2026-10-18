@@ -1,8 +1,8 @@
-# October 06, 2026
+# October 06, 2026 - Initial Project Meeting
 
-**Title**: Inital Project Meeting
+> **Meeting Type:** Weekly Team Sync 
 
-Attendance
+## Attendance
 - [X] Abdou
 - [X] Ebube
 - [ ] Joaquin
@@ -10,23 +10,23 @@ Attendance
 - [X] Nick
 - [X] Daniel
 
-Discussion Summary
-: Met with mentor Jordan to gauge current status. Complete items in TODO
+## Discussion Summary
+Met with our TA mentor, Jordan, to gauge the current project status and review pending tasks. The primary focus is organizing the backlog and preparing foundational project deliverables.
 
-TODO
-- Set up project boards for user stories and sprint planning
-- Look into importance of features and difficulty of implementation
-- Set up wiki for project deliverables
-- Assign tasks (CRC card creation, Wiki setup, UI/storyboarding)
-- Follow up on sample org structure with Jordan
+## Action Items
+* Set up project boards for user stories and sprint planning
+* Look into the importance of features and the difficulty of implementation
+* Set up wiki for project deliverables
+* Assign tasks (CRC card creation, Wiki setup, UI/storyboarding)
+* Follow up on sample org structure with Jordan
 
-***
+---
 
-# October 13, 2026
+# October 13, 2026 - Project Meeting #1
 
-**Title**: Project Meeting #1
+> **Meeting Type:** Weekly Team Sync  
 
-Attendance
+## Attendance
 - [X] Abdou
 - [X] Ebube
 - [X] Joaquin
@@ -34,17 +34,19 @@ Attendance
 - [X] Nick
 - [ ] Daniel
 
-Discussion Summary
-: The goal is to complete Project Part 2 before next week and have content available for feedback.
+## Discussion Summary
+The main goal is to complete Project Part 2 before next week and have the core content available for Jordan's feedback. Delegated tasks to ensure everyone has clear ownership of deliverables. These delegations are shown below:
 
-Delegating tasks:
-- UI Mockups: Daniel, Lem, Abdou
-- CRC: Joaquin
-- Product Backlog: Nick
-- Wiki: Ebube (work with CRC and Product)
+### Task Delegations
+| Task Area | Assigned To | Notes / Details |
+| :--- | :--- | :--- |
+| **UI Mockups** | Daniel, Lem, Abdou | Visual layout and user flow design |
+| **CRC Cards** | Joaquin | Object-oriented analysis |
+| **Product Backlog** | Nick | User stories and prioritization |
+| **Wiki Setup** | Ebube | Coordinate with CRC and Product leads |
 
-Next Steps
+---
+
+## Action Items
 - Complete Project Part 2 for Jordan's review
 - Evaluate the project foundation for the next parts of the project
-
-
