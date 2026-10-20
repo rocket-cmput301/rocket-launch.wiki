@@ -4,6 +4,7 @@ Add CRC cards for each class.
 - Class names marked with asterisk (*) are proposed classes that may be refactored as the group wants / should expect to be updated very frequently during development
 - Responsibilities marked with a (+) at the beginning are related to the WOW Factors that haven't been confirmed yet
 
+
 ## To Be Categorized
 
 #### DashboardView*
@@ -15,20 +16,27 @@ Add CRC cards for each class.
 ---
 ## Actors
 
-#### User
+#### User/Entrant
 | Responsibilities | Collaborators |
 |---|---|
-| Storing a User's profile data | User |
-| Store/display user uploaded profile images | Reservation |
+| Storing a User's profile data | Profile |
+| Store user uploaded profile images |  |
 | Store a list of a User's current Reservations |  |
 | Store a User's past reservations (history) | 
-| Allow Users to adjust reservation preferences | 
-| Allow Users to delete their User Profile if they wish |
+
+#### Profile
+| Responsibilities | Collaborators |
+|---|---|
+| Displays a User's information stored in the corresponding User class | User |
+| Allows Users to change info on their profile | Reservation |
+| Allow Users to adjust reservation preferences |  |
+| Allow Users to delete their User Profile if they wish | |
 | (+) Allow a User to adjust their accessibility preferences | |
 
 
 
-#### Host/Owner*
+
+#### Owner/Host
 | Responsibilities | Collaborators |
 |---|---|
 | Hold a list of Campsites an Owner has posted | Campsite |
@@ -39,7 +47,7 @@ Add CRC cards for each class.
 |---|---|
 | Moderate the app with the ability to browse and delete profiles/campsites/images | User |
 | Grant special permissions to Admin Users (browse, delete, create, update, etc.) | Campsite |
-| Inherit User or Host class attributes/methods if desired |  |
+| Inherit User or Owner class attributes/methods if desired |  |
 
 
 ---
@@ -79,7 +87,7 @@ Add CRC cards for each class.
 #### CampsiteDB*
 | Responsibilities | Collaborators |
 |---|---|
-| Store all current Campsites posted by Hosts  | Campsite |
+| Store all current Campsites posted by Owners  | Campsite |
 | Associate Waitlist objects to corresponding Campsite objects | Lottery |
 
 #### CampsiteDBConnector*
@@ -91,14 +99,14 @@ Add CRC cards for each class.
 | Responsibilities | Collaborators |
 |---|---|
 | Communicates with the User their Lottery Status (win/lose) | User |
-| Allows Users to leave/ |
+| Allows Users to leave Lottery if they wish and optionally indicate a reason |
 
 #### LotteryWaitlist*
 | Responsibilities | Collaborators |
 |---|---|
 | Store a list of Users interested in a particular campsite | User |
 | Add and remove Users from the list as they desire | Campsite |
-| Only allow Users to join according to the time block established by the Host | Host |
+| Only allow Users to join according to the time block established by the Owner | Owner |
 | Randomly choose Users from list when time window closes (communicates with Lottery class) | Lottery |
 
 
@@ -108,8 +116,8 @@ Add CRC cards for each class.
 | Display info of a particular campsite reservation | Campsite |
 | Store status of reservation (Open, Closed, Confirmed)| Lottery |
 | Store associated User of the reservation | User |
-| Allow Users to download a .CSV file of the Reservation | Host |
-| (+) Allow Users to Contact the Host of a particular Reservation |  |
+| Allow Users to download a .CSV file of the Reservation | Owner |
+| (+) Allow Users to Contact the Owner of a particular Reservation |  |
 
 #### ReservationList*
 | Responsibilities | Collaborators |
@@ -130,8 +138,9 @@ Add CRC cards for each class.
 | Allow Users to start threads / reply to a thread about a Campsite |  |
 | (+) Allow Users to react in threads|  |
 
-#### HostChat* 
+#### OwnerChat* 
 | Responsibilities | Collaborators |
 |---|---|
-| Allow Users to communicate with Hosts | User |
-| Store chats with hosts for a particular User | Host |
+| Allow Users to communicate with Owners | User |
+| Store chats with Owners for a particular User | Owner |
+| Allow Admin to view all OwnerChats | Admin |
