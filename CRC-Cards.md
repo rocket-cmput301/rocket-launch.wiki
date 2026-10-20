@@ -4,15 +4,6 @@ Add CRC cards for each class.
 - Class names marked with asterisk (*) are proposed classes that may be refactored as the group wants / should expect to be updated very frequently during development
 - Responsibilities marked with a (+) at the beginning are related to the WOW Factors that haven't been confirmed yet
 
-## Category Template
-#### Class Name
-| Responsibilities | Collaborators |
-|---|---|
-| r1 | c1 |
-| r2 | c2 |
-| r3 | c3 |
----
-
 ## To Be Categorized
 
 #### DashboardView*
@@ -31,13 +22,24 @@ Add CRC cards for each class.
 | Store/display user uploaded profile images | Reservation |
 | Store a list of a User's current Reservations |  |
 | Store a User's past reservations (history) | 
+| Allow Users to adjust reservation preferences | 
+| Allow Users to delete their User Profile if they wish |
 | (+) Allow a User to adjust their accessibility preferences | |
+
+
 
 #### Host/Owner*
 | Responsibilities | Collaborators |
 |---|---|
 | Hold a list of Campsites an Owner has posted | Campsite |
 | Allow Owners to make public postings of Campsites on the app |  |
+
+#### Admin
+| Responsibilities | Collaborators |
+|---|---|
+| Moderate the app with the ability to browse and delete profiles/campsites/images | User |
+| Grant special permissions to Admin Users (browse, delete, create, update, etc.) | Campsite |
+| Inherit User or Host class attributes/methods if desired |  |
 
 
 ---
@@ -85,14 +87,19 @@ Add CRC cards for each class.
 |---|---|
 | Connects to Firestore Database | CampsiteDB |
 
+#### Lottery
+| Responsibilities | Collaborators |
+|---|---|
+| Communicates with the User their Lottery Status (win/lose) | User |
+| Allows Users to leave/ |
 
 #### LotteryWaitlist*
 | Responsibilities | Collaborators |
 |---|---|
 | Store a list of Users interested in a particular campsite | User |
-| Add and remove Users from the list  | Campsite |
-| Only allow Users to join according to the time window established by the Host | Host |
-| Randomly choose Users from list when time window closes* | Reservation |
+| Add and remove Users from the list as they desire | Campsite |
+| Only allow Users to join according to the time block established by the Host | Host |
+| Randomly choose Users from list when time window closes (communicates with Lottery class) | Lottery |
 
 
 #### Reservation
@@ -103,6 +110,12 @@ Add CRC cards for each class.
 | Store associated User of the reservation | User |
 | Allow Users to download a .CSV file of the Reservation | Host |
 | (+) Allow Users to Contact the Host of a particular Reservation |  |
+
+#### ReservationList*
+| Responsibilities | Collaborators |
+|---|---|
+| Store & Display all current reservations for a User and their statuses | Reservation |
+| Represent current and past reservations | User |
 
 ---
 
