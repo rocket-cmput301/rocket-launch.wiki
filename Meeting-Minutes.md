@@ -67,6 +67,7 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 * Start coding before UML
 * Code should have KDocs documentation
 * Set up Firestore and Google API dependencies ASAP
+* Decide on code conventions and project file structure before coding
 
 ### Task Delegations
 * Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
@@ -78,3 +79,5 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 * Begin work on project part 3. This section includes the UML diagram, which is time-consuming.
 * Set up repo for development
 * Set up Google API and Firebase. We need to apply for these, so do them ASAP.
+* Decide on a coding convention for class names and project structure before you start coding.
+* Address all feedback that Jordan provides for project part 2 before we start coding.
