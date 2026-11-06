@@ -81,3 +81,60 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 * Set up Google API and Firebase. We need to apply for these, so do them ASAP.
 * Decide on a coding convention for class names and project structure before you start coding.
 * Address all feedback that Jordan provides for project part 2 before we start coding.
+
+# October 27, 2026 - Sprint Planning #1
+
+> **Meeting Type:** Weekly Team Sync 
+
+## Attendance
+- [X] Abdou
+- [X] Ebube
+- [X] Joaquin
+- [X] Lem
+- [X] Nick
+- [X] Daniel
+
+## Discussion Summary
+- Discussed with
+
+### Task Delegations
+* Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
+* Daniel, Abdou - Set up Firebase and Google API
+* Lem, Joaquin, Nick - Work on basic end-to-end campsite owner and entrant functionality
+* Everyone - Work on a bit of coding for Jordan's review next meeting; Address team feedback
+
+## Action Items
+* Begin work on project part 3. This section includes the UML diagram, which is time-consuming.
+* Set up repo for development
+* Set up Google API and Firebase. We need to apply for these, so do them ASAP.
+* Decide on a coding convention for class names and project structure before you start coding.
+* Address all feedback that Jordan provides for project part 2 before we start coding.
+
+# November 3, 2026 - Sprint Planning #2
+
+> **Meeting Type:** Sprint Planning & Review
+
+## Attendance
+- [X] Abdou
+- [X] Ebube
+- [X] Joaquin
+- [X] Lem
+- [X] Nick
+- [X] Daniel
+
+## Sprint Review
+- Lem
+  - D
+
+## Discussion Summary
+- Received feedback on current sp
+
+## Sprint Planning
+* Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
+* Daniel, Abdou - Set up Firebase and Google API
+* Lem, Joaquin, Nick - Work on basic end-to-end campsite owner and entrant functionality
+* Everyone - Work on a bit of coding for Jordan's review next meeting; Address team feedback
+
+
+
+
