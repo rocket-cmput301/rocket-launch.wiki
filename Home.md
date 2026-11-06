@@ -4,14 +4,14 @@ Team Rocket is a group designing a campsite reservation system application. This
 
 ## Project Team
 
-| Team Member | GitHub Username|
-| ----------- | ----------- |
-| Abdou Murad | AbdouMurad |
-| Ebube Odeluga | over-czx |
-| Joaquin Carbonell | jiai27 |
-| Lem Dipasupil | Lem-D |
-| Nick Alamil | franconick |
-| Daniel Njoku | danjokuuu |
+| Name | CCID | GitHub |
+| ----------- | ----------- | ----------- |
+| Abdou Murad | aymurad | AbdouMurad |
+| Ebube Odeluga | eodeluga | over-czx |
+| Joaquin Carbonell | jmcarbon | jiai27 |
+| Lem Dipasupil | ldipasup | Lem-D |
+| Nick Alamil | nalamil | franconick |
+| Daniel Njoku | njoku1 | danjokuuu |
 
 ## Project Deliverables
 * [Product Backlog](https://github.com/orgs/rocket-cmput301/projects/2)
