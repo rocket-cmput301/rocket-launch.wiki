@@ -1,4 +1,4 @@
-# October 06, 2026 - Initial Project Meeting
+# October 06, 2026
 
 > **Meeting Type:** Weekly Team Sync 
 
@@ -11,7 +11,8 @@
 - [X] Daniel
 
 ## Discussion Summary
-Met with our TA mentor, Jordan, to gauge the current project status and review pending tasks. The primary focus is organizing the backlog and preparing foundational project deliverables.
+- Met with our TA mentor, Jordan, to gauge current project status and review pending tasks
+- Primary focus is organizing the backlog and preparing foundational project deliverables
 
 ## Action Items
 * Set up project boards for user stories and sprint planning
@@ -20,7 +21,7 @@ Met with our TA mentor, Jordan, to gauge the current project status and review p
 * Assign tasks (CRC card creation, Wiki setup, UI/storyboarding)
 * Follow up on sample org structure with Jordan
 
-# October 13, 2026 - Project Meeting #1
+# October 13, 2026
 
 > **Meeting Type:** Weekly Team Sync  
 
@@ -33,7 +34,9 @@ Met with our TA mentor, Jordan, to gauge the current project status and review p
 - [ ] Daniel
 
 ## Discussion Summary
-The main goal is to complete Project Part 2 before next week and have the core content available for Jordan's feedback. Delegated tasks to ensure everyone has clear ownership of deliverables. These delegations are shown below:
+- Main goal is to complete Project Part 2 before next week
+- Core content should be available for Jordan's feedback
+- Delegated tasks so everyone has clear ownership of deliverables (see below)
 
 ### Task Delegations
 | Task Area | Assigned To | Notes / Details |
@@ -47,7 +50,7 @@ The main goal is to complete Project Part 2 before next week and have the core c
 - Complete Project Part 2 for Jordan's review
 - Evaluate the project foundation for the next parts of the project
 
-# October 20, 2026 - Project Meeting #2
+# October 20, 2026
 
 > **Meeting Type:** Weekly Team Sync 
 
@@ -60,14 +63,16 @@ The main goal is to complete Project Part 2 before next week and have the core c
 - [X] Daniel
 
 ## Discussion Summary
-Met with our mentor Jordan to review the project part 2 deliverables. Deliverables were overall well done. Jordan expressed that these deliverables are intended as a first draft and will be iterated during development. Jordan said we will receive feedback on our deliverables, and we're expected to address it before proceeding to part 3.
-
-Jordan provided strategies for project part 3. Project part 3 will include p and the development of a UML Class Diagram. Some advice is listed below:
-
-* Start coding before UML
-* Code should have KDocs documentation
-* Set up Firestore and Google API dependencies ASAP
-* Decide on code conventions and project file structure before coding
+- Met with mentor Jordan to review the Project Part 2 deliverables
+- Deliverables were overall well done
+- Jordan said the deliverables are a first draft and will be iterated during development
+- Jordan will provide feedback on the deliverables, and we're expected to address it before proceeding to Part 3
+- Jordan provided strategies for Part 3, which will include p and the development of a UML Class Diagram
+- Advice from Jordan:
+  * Start coding before UML
+  * Code should have KDocs documentation
+  * Set up Firestore and Google API dependencies ASAP
+  * Decide on code conventions and project file structure before coding
 
 ### Task Delegations
 * Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
@@ -82,9 +87,9 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 * Decide on a coding convention for class names and project structure before you start coding.
 * Address all feedback that Jordan provides for project part 2 before we start coding.
 
-# October 27, 2026 - Sprint Planning #1
+# October 27, 2026
 
-> **Meeting Type:** Weekly Team Sync 
+> **Meeting Type:** Sprint Planning
 
 ## Attendance
 - [X] Abdou
@@ -95,22 +100,25 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 - [X] Daniel
 
 ## Discussion Summary
-- Discussed with
+- Reviewed Part 2 feedback. Overall well done, but needed the following:
+  - Add more storyboard sequences. Ex. looking through and deleting profiles, etc.
+  - Decide which WOW factor(s) to include. Recommended to implement only one
+  - Think about adding extra relationships and collaborators for object oriented design
+- Firebase and Google API have been set up, so we may begin coding
+- Recommended to start development ASAP as halfway checkpoint is in roughly two weeks
+- Order of development
+  - Code
+  - UML class diagram
+  - Storyboard improvements
 
-### Task Delegations
-* Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
-* Daniel, Abdou - Set up Firebase and Google API
-* Lem, Joaquin, Nick - Work on basic end-to-end campsite owner and entrant functionality
+## Sprint Planning
+* Ebube - Set up CI workflow; work on UML class diagram
+* Daniel - Address project part 2 feedback
+* Nick - Create UI elements based on the Figma storyboards
+* Lem, Joaquin, Abdou - Work on basic end-to-end campsite owner and entrant functionality
 * Everyone - Work on a bit of coding for Jordan's review next meeting; Address team feedback
 
-## Action Items
-* Begin work on project part 3. This section includes the UML diagram, which is time-consuming.
-* Set up repo for development
-* Set up Google API and Firebase. We need to apply for these, so do them ASAP.
-* Decide on a coding convention for class names and project structure before you start coding.
-* Address all feedback that Jordan provides for project part 2 before we start coding.
-
-# November 3, 2026 - Sprint Planning #2
+# November 3, 2026
 
 > **Meeting Type:** Sprint Planning & Review
 
@@ -123,18 +131,25 @@ Jordan provided strategies for project part 3. Project part 3 will include p and
 - [X] Daniel
 
 ## Sprint Review
-- Lem
-  - D
+- Part 2 feedback addressed
+- Set up Firestore and Google API
+- Set up CI workflow for merging on main
+- UML Class Diagram is in progress
+- Implemented campsite creation
+- Completed UI components
+- Implemented search filters
 
 ## Discussion Summary
-- Received feedback on current sp
+- Project Part 3 is due this week, Nov 6 @ 5 PM
+  - Demos will happen the first lab session after reading week
+  - Bugs can be fixed between the Project Part 3 deadline and demo, but are marked separately
+  - Deadline for teammate feedback form is Nov 14
+- Project Part 4 is due Nov 30, at which point all user stories must be completed
 
 ## Sprint Planning
-* Ebube - Set up GitHub repo rules (PR acceptance, CI/CD, CI & Branch protection on main); look online for resources 
-* Daniel, Abdou - Set up Firebase and Google API
-* Lem, Joaquin, Nick - Work on basic end-to-end campsite owner and entrant functionality
-* Everyone - Work on a bit of coding for Jordan's review next meeting; Address team feedback
-
-
-
-
+* Ebube - Complete UML class diagram, make project backlog public
+* Abdou - Work on lottery system
+* Lem, Nick - Connect UI components to the backend
+* Daniel - Help Nick with the UI components
+* Joaquin - Complete user stories
+* Everyone - Complete user stories for project part 3
