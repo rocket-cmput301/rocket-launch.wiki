@@ -12,3 +12,9 @@ Team Rocket is a group designing a campsite reservation system application. This
 | Lem Dipasupil | Lem-D |
 | Nick Alamil | franconick |
 | Daniel Njoku | danjokuuu |
+
+## Project Deliverables
+* [Product Backlog](https://github.com/orgs/rocket-cmput301/projects/2)
+* [[CRC Cards]]
+* [[User Interface Mockups]]
+* [[UML Diagram]]
