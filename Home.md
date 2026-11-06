@@ -13,8 +13,9 @@ Team Rocket is a group designing a campsite reservation system application. This
 | Nick Alamil | nalamil | franconick |
 | Daniel Njoku | njoku1 | danjokuuu |
 
-## Project Deliverables
+## Project Deliverables (Part 3)
 * [Product Backlog](https://github.com/orgs/rocket-cmput301/projects/2)
 * [[CRC Cards]]
 * [[User Interface Mockups]]
 * [[UML Diagram]]
+* [[Glossary]]
