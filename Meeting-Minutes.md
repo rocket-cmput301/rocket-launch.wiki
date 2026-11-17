@@ -153,3 +153,36 @@
 * Daniel - Help Nick with the UI components
 * Joaquin - Complete user stories
 * Everyone - Complete user stories for project part 3
+
+# November 17, 2026
+
+> **Meeting Type:** Halfway Checkpoint Demo & Sprint Planning
+
+## Attendance
+- [X] Abdou
+- [X] Ebube
+- [X] Joaquin
+- [X] Lem
+- [X] Nick
+- [X] Daniel
+
+## Sprint Review
+- Halfway checkpoint complete - demonstrated current functionality to TA mentor Jordan
+  - Showcased lottery, campsite creation, firestore persistence, profile settings, and campsite reservation logic
+
+## Discussion Summary
+- Project Part 4 is due Nov 30, at which point all user stories must be completed
+  - Need a polished product
+- Live demonstration will happen on Dec 1. Will present to the whole class
+- Recommendations:
+  - Figure out profile and campsite images
+  - Storyboards should represent current UI design and should include flows
+  - UML class diagram should reflect final product
+  - Get user roles set up before implementing notifications and CSVs
+
+## Sprint Planning
+* Ebube - Start admin user stories, clean up project backlog to reflect new user stories
+* Abdou - Finish assigned campsite owner user stories
+* Lem, Joaquin - Complete lottery user stories and update documentation
+* Daniel - Design new UI components and work on map images with Nick
+* Nick - Add image support for map interface, campsite cards, and user profiles
