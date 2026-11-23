@@ -16,7 +16,9 @@
 | Campsite | A physical campsite where people can stay to do regular outdoor activities at their leisure |
 | Campsite Posting | Listing made by an Owner on the app to give people a chance to stay at their campsite | 
 | Waitlist | A queue people can join if they are interested in a particular campsite posting. One waitlist exists per campsite posting. |
-| Lottery | A winning pool of people in a Campsite's Waitlist that are granted the opportunity to make a reservation at a Campsite. Expires after an allotted amount of time. Winning pool size is set by the Owner. |
+| Lottery | A winning pool of people in a Campsite's Waitlist that are granted the opportunity to make a reservation at a Campsite. Expires after its booking period. Winning pool size is set by the Owner. A whole Lottery Lifetime is made up of Registration Period + Booking Period|
+| Registration Period | A range of dates during which a Lottery's waitlist can be joined by Users. At the end of the Registration Period, winners are randomly selected. |
+| Booking Period | A range of dates during which Lottery winners can make reservations. Always occurs after Registration period. |
 | Reservation | A booking made by a person in a Campsite lottery's winning pool to stay at that Campsite for a desired amount of time. Can be rejected by a User and can optionally provide a reason. |
 | Review | Short description of a User's experience and impressions of a particular Campsite, may also include a 'quality score' rating out of 5 stars to summarize the experience |
 
