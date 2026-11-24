@@ -188,3 +188,45 @@
 * Lem, Joaquin - Complete lottery user stories and update documentation
 * Daniel - Design new UI components and work on map images with Nick
 * Nick - Add image support for map interface, campsite cards, and user profiles
+
+# November 24, 2026
+
+> **Meeting Type:** Sprint Planning
+
+## Attendance
+- [X] Abdou
+- [X] Ebube
+- [X] Joaquin
+- [X] Lem
+- [X] Nick
+- [X] Daniel
+
+## Sprint Review
+- User Profile has been set up, admin user stories are underway
+- Map wow factor has been added to explore page
+- Reservation lists have been completed
+- Firebase Storage for images has been implemented
+- 
+
+## Discussion Summary
+- Project Part 4 is due Nov 30, at which point all user stories must be completed
+  - Need a polished product
+- Live demonstration will happen on Dec 1. Will present to the whole class
+  - 5-minute presentation block: 3 mins present; 2 mins setup and questions
+  - Make it engaging and fun
+- Recommendations:
+  - Figure out profile and campsite images
+  - Storyboards should represent current UI design and should include flows
+  - UML class diagram should reflect final product
+  - Get user roles set up before implementing notifications and CSVs
+- Chosen Wow Factor(s): 
+  - Map View - users can view campsites on a map
+
+## Sprint Planning
+* Ebube - Complete admin user stories and set up images
+* Abdou - Finish assigned campsite owner user stories and start QR Code
+* Joaquin - Complete lottery user stories and update documentation
+* Lem - Work on notifications
+* Daniel - Design new UI components and work on map images with Nick
+* Nick - Add image support for map interface, campsite cards, and user profiles
+* Everyone - WOrk on UML and document code
