@@ -179,6 +179,8 @@
   - Storyboards should represent current UI design and should include flows
   - UML class diagram should reflect final product
   - Get user roles set up before implementing notifications and CSVs
+- Chosen Wow Factor(s): 
+  - Map View - users can view campsites on a map
 
 ## Sprint Planning
 * Ebube - Start admin user stories, clean up project backlog to reflect new user stories
